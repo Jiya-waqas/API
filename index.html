@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+    <title>API</title>
+</head>
+<body>
+    <p>enter a number</p>
+    <input type="number" name="number" id="number" min="0" max="20">
+    <button onclick="validateInput()">OK</button>
+    <p id="message"></p>
+    <script>
+        function validateInput(){
+            let input= document.getElementById("number");
+
+            if (!input.checkValidity()){
+                document.getElementById("message").innerHTML= input.validationMessage
+            }
+            else{
+                document.getElementById("message").innerHTML= "Input is ok"
+            }
+        }
+    </script>
+</body>
